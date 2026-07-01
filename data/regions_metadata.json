@@ -1,0 +1,25 @@
+{
+  "regions": {
+    "Hanle": {
+      "coordinates": [78.96, 32.78]
+    },
+    "Varanasi": {
+      "coordinates": [82.97, 25.31]
+    },
+    "Araku": {
+      "coordinates": [82.87, 18.33]
+    },
+    "Sohra": {
+      "coordinates": [91.73, 25.27]
+    },
+    "Spiti": {
+      "coordinates": [78.07, 32.22]
+    },
+    "Kutch": {
+      "coordinates": [70.03, 23.81]
+    },
+    "Wayanad": {
+      "coordinates": [76.13, 11.68]
+    }
+  }
+}
