@@ -18,3 +18,8 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Local drafts (do not commit/push)
+/article/
+/Lunar_Project.docx
+/Lunar_Project.pdf
